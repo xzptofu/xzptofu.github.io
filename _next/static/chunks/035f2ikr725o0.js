@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,46142,t=>{"use strict";let e=t.i(47167).default.env.NEXT_PUBLIC_BASE_PATH??"";t.s(["sitePath",0,function(t){return`${e}${t}`}])}]);

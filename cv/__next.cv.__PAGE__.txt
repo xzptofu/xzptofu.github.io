@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/_next/static/chunks/0dbhjjzl8qfwv.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"notice","children":[["$","meta",null,{"httpEquiv":"refresh","content":"0;url=/Zhipan_Xu_CV.pdf"}],["$","h1",null,{"children":"Résumé"}],["$","p",null,{"children":["$","a",null,{"href":"/Zhipan_Xu_CV.pdf","children":"Open the résumé (PDF)"}]}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"thfH5AcuQSlbg0ANcNs9O"}
+4:null
