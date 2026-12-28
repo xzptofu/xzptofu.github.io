@@ -2,4 +2,4 @@
 :HL["/_next/static/chunks/0amq6lvvijozm.css","style"]
 :HL["/fonts/newsreader-latin-variable.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/night-light/profile.jpg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"-deED5DKYS7XskyfxSQAs"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"N94kpKZoe44WV4JT5Pu4o"}
