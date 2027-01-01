@@ -1,5 +1,5 @@
 :HL["/_next/static/chunks/08ivj0any2udk.css","style"]
-:HL["/_next/static/chunks/04h2vjr0u3-5a.css","style"]
+:HL["/_next/static/chunks/11p86gmsk8lo-.css","style"]
 :HL["/fonts/newsreader-latin-variable.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/night-light/profile.jpg","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"d7bzza0HK-T1REBScMXTY"}
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"E8wOYkKV_sOrnXHRw94KG"}
